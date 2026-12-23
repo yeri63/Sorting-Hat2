@@ -22,7 +22,7 @@
 
 * Once a trait has been asked, it won't be asked again. Why should it be, since the hat already knows the answer?
 
-* To answer the question about each trait, enter a 1 for yes, 0 for no, then press the ENT key. Alternatively, press 1 for yes, and nothing for no, followed by the ENT key.
+* To answer the question about each trait, enter a 1 for yes, 0 for no, then press the EXE key. Alternatively, press 1 for yes, and nothing for no, followed by the EXE key.
 
 * If any traits are confusing, not to worry. Just answer No and wait for the next question. There's others you're sure to know.
 
