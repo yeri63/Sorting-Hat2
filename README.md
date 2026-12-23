@@ -15,8 +15,7 @@
 | blue, bronze  | intelligence, creativity, learning, wit        |
 | green, silver | ambition, cunning, leadership, resourcefulness |
 </div>
-<p>The sorting process begins by asking asking if you match one of these traits, picked at random. If you do, a point is added to that house to mark that as a potential solution. This continues for the first seven questions, afterwhich, the house totals are checked after each question, to see which one has more points than the rest. Once that occurs, the hat will announce your chosen house, the one with the most points, magically coinciding with your personality type of course!</p>
-<p>Some modifications were added, making the experience more entertaining, especially if used during a party where many are present, anxiously waiting to determine their own house membership.</p>
+<p>The sorting process begins by asking asking if you match one of these traits, picked at random. If you do, a point is added to that house to mark that as a potential solution. House totals are checked after each question, to see which one is the first to get four points. Once that occurs, the hat will announce this house, the one with the most points, magically coinciding with your personality type of course!</p>
 
 * There are 9 personality traits per house to choose from.
 
